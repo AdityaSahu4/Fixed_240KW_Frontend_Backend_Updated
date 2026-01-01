@@ -1,4 +1,4 @@
-# Fixed_240KW_Frontend and Backend
+# Fixed_240KW_Frontend and Backend - Updated
 
 This project contains both **Frontend** and **Backend** for the Fixed 240 kW platform.
 
@@ -22,15 +22,15 @@ python -m venv .venv
 ```bash
 .venv\Scripts\activate
 ```
-4. Install required packages
+4. Install backend dependencies:
 ```bash
-pip install fastapi uvicorn sqlalchemy pydantic
+pip install -r requirements.txt
 ```
 5. Run the backend server
 ```bash
 uvicorn app:app --reload
 ```
-6. Access URLs
+6. Access backend URLs
 ```bash
 http://127.0.0.1:8000
 http://127.0.0.1:8000/docs
@@ -71,7 +71,31 @@ npm run dev
 http://localhost:5173
 ```
 
+---
 
+## 📂 Project Structure
+
+```text
+Fixed_240KW_Frontend_Backend/
+│
+├── backend/
+│   ├── core/                 # Database & core configuration
+│   ├── modules/              # Feature-based backend modules
+│   │   ├── auth/             # Authentication & authorization (SignUp and Login)
+│   │   ├── product_details/  # ProductDetails-related APIs & models (Product Details Page - Inquiry)
+│   │   └── testing_request/  # Testing workflow & requests (M1)
+│   ├── app.py                # FastAPI application entry point
+│   └── requirements.txt      # Backend dependencies
+│
+├── src/
+│   ├── contexts/             # Global state management
+│   ├── layouts/              # Layout components
+│   ├── pages/                # Application pages
+│   └── services/             # API service layer
+│
+├── .gitignore
+├── package.json
+└── README.md
 
 
 
